@@ -1,0 +1,41 @@
+# Secrets
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# State & logs (runtime, pas du code)
+weather_state.json
+radar_state.json
+weather.log
+radar.log
+nohup.out
+
+# Docs privés
+docs/STRATEGIE.md
+
+# OS
+.DS_Store
+
+# Claude
+.claude/
+
+# Archive logs & state
+archive/*.log*
+archive/*_state.json
+archive/state.json
+
+# Legacy & personal data (not for public repo)
+archive/
+knowledge/
+weather_trades.csv
+weather_trades_pre_fix.csv
+weather_calibration.csv
+weather.pid
+
+# Test cache
+.pytest_cache/
+docs/STATUS.md
+docs/
