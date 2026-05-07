@@ -21,7 +21,7 @@ The bot targets markets like "Will the high temperature in [city] exceed X°F on
 ## Installation
 
 ```bash
-git clone https://github.com/yourusername/polymarket-weather-bot
+git clone https://github.com/GregoryBartolo/polymarket-weather-bot
 cd polymarket-weather-bot
 
 python3 -m venv venv
@@ -53,17 +53,14 @@ python3 cli.py pnl
 ```
 ├── weather_bot.py       # Main bot
 ├── cli.py               # Monitoring CLI
-├── docs/
-│   ├── ARCHITECTURE.md  # Detailed system design
-│   ├── ROADMAP.md       # Planned improvements
-│   └── CRITIQUE.md      # Known weaknesses
 ├── scripts/
 │   ├── watchdog.sh      # Auto-restart watchdog
+│   ├── test_weather.py  # Manual tests
 │   └── debug_resolver.py
-└── tests/               # Pytest test suite
+├── tests/               # Pytest test suite
+├── .env.example         # Required environment variables
+└── requirements.txt
 ```
-
-See `docs/ARCHITECTURE.md` for a deep dive into the edge calculation, Kelly sizing, and market selection logic.
 
 ## Disclaimer
 
